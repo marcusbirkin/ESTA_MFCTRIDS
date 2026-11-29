@@ -2,7 +2,7 @@
  * @file esta_mfcrids.hpp
  * @brief ESTA ManufacturerIDs
  * @details Auto generated from https://tsp.esta.org/tsp/working_groups/CP/mfctrIDs.php
- * @date 2026-11-15T04:04:57Z
+ * @date 2026-11-29T04:52:32Z
  */
 
 #ifndef ESTA_MFCTRIDS_HPP
@@ -258,6 +258,7 @@ namespace ESTA {
 			{0x01DE, L"Guangzhou Baiyun Xinxiang Lighting Equipment Factory (XPRO LIGHT)"s},
 			{0x01DF, L"GuangZhou Dream Lighting Equipment Co., Ltd."s},
 			{0x01E0, L"IBN Labs Ltd."s},
+			{0x01F2, L"F111 Studio Design"s},
 			{0x0200, L"Lighting Infusion LLC"s},
 			{0x0201, L"Blinkinlabs, LLC"s},
 			{0x0202, L"Paul Heuts"s},
@@ -401,6 +402,7 @@ namespace ESTA {
 			{0x04D8, L"Guangzhou Hong Yuan Electronic Technology Co., LTD."s},
 			{0x04DC, L"Modern Stage Service Projects"s},
 			{0x04DD, L"Topstriving Photoelectricity Technology Co., Ltd."s},
+			{0x04DE, L"Enzo Dubocage"s},
 			{0x04E2, L"TOKI CORPORATION"s},
 			{0x04E6, L"Kelvix"s},
 			{0x04EA, L"Promin"s},
@@ -597,6 +599,7 @@ namespace ESTA {
 			{0x0748, L"Chromateq"s},
 			{0x074F, L"Panasonic Electric Works Co., Ltd."s},
 			{0x0753, L"F&V Europe B.V."s},
+			{0x0754, L"Guangzhou Lightlion Lighting Control Technology Co., LTD"s},
 			{0x0758, L"IMPOLUX GmbH"s},
 			{0x075E, L"TEKNiTS Middle East FZ LLC"s},
 			{0x075F, L"LEDEngin Inc."s},
@@ -1261,7 +1264,10 @@ namespace ESTA {
 			{0x1AE2, L"Jonas Rüter"s},
 			{0x1AFA, L"TMB"s},
 			{0x1AFD, L"Shenzhen ZMO Information Technology Co., Ltd."s},
+			{0x1B03, L"Spherical Goat"s},
+			{0x1B0C, L"Guangdong Jingran Lighting Control Technology Co., Ltd."s},
 			{0x1B6F, L"Guangzhou Bojiang Optoelectronics Co., Ltd."s},
+			{0x1B7B, L"Guangzhou Jingran Intelligent Technology Co., Ltd."s},
 			{0x1B7E, L"Kaltech Lighting Systems"s},
 			{0x1B9C, L"Vossloh-Schwabe Deutschland GmbH"s},
 			{0x1BAB, L"Guangzhou Weiyuan Electron Technology Co., Ltd."s},
@@ -1444,6 +1450,7 @@ namespace ESTA {
 			{0x4241, L"BECKHOFF Automation GmbH"s},
 			{0x4243, L"Bill Coghill Company : Bill Coghill Design"s},
 			{0x4245, L"Bytecraft Entertainment Pty Ltd"s},
+			{0x424C, L"BL Lighting"s},
 			{0x424F, L"BOTEX"s},
 			{0x4253, L"Barco"s},
 			{0x42A2, L"Birket Engineering, Inc."s},
