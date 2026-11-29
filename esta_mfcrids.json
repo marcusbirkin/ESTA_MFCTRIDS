@@ -1,5 +1,5 @@
 ﻿{
-  "lastUpdated": "2026-11-15T04:05:35Z",
+  "lastUpdated": "2026-11-29T04:53:03Z",
   "manufacturers": [
     {
       "manufacturerID": 0,
@@ -1328,6 +1328,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 498,
+      "organizationName": "",
+      "company": "F111 Studio Design",
+      "registered": true
+    },
+    {
       "manufacturerID": 512,
       "organizationName": "",
       "company": "Lighting Infusion LLC",
@@ -2183,6 +2189,12 @@
       "manufacturerID": 1245,
       "organizationName": "",
       "company": "Topstriving Photoelectricity Technology Co., Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 1246,
+      "organizationName": "",
+      "company": "Enzo Dubocage",
       "registered": true
     },
     {
@@ -3359,6 +3371,12 @@
       "manufacturerID": 1875,
       "organizationName": "",
       "company": "F&V Europe B.V.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 1876,
+      "organizationName": "",
+      "company": "Guangzhou Lightlion Lighting Control Technology Co., LTD",
       "registered": true
     },
     {
@@ -7346,9 +7364,27 @@
       "registered": true
     },
     {
+      "manufacturerID": 6915,
+      "organizationName": "",
+      "company": "Spherical Goat",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6924,
+      "organizationName": "",
+      "company": "Guangdong Jingran Lighting Control Technology Co., Ltd.",
+      "registered": true
+    },
+    {
       "manufacturerID": 7023,
       "organizationName": "",
       "company": "Guangzhou Bojiang Optoelectronics Co., Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 7035,
+      "organizationName": "",
+      "company": "Guangzhou Jingran Intelligent Technology Co., Ltd.",
       "registered": true
     },
     {
@@ -8441,6 +8477,12 @@
       "manufacturerID": 16965,
       "organizationName": "",
       "company": "Bytecraft Entertainment Pty Ltd",
+      "registered": true
+    },
+    {
+      "manufacturerID": 16972,
+      "organizationName": "",
+      "company": "BL Lighting",
       "registered": true
     },
     {
