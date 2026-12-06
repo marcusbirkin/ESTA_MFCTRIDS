@@ -2,7 +2,7 @@
  * @file esta_mfcrids.hpp
  * @brief ESTA ManufacturerIDs
  * @details Auto generated from https://tsp.esta.org/tsp/working_groups/CP/mfctrIDs.php
- * @date 2026-11-29T04:52:32Z
+ * @date 2026-12-06T05:06:11Z
  */
 
 #ifndef ESTA_MFCTRIDS_HPP
@@ -166,6 +166,7 @@ namespace ESTA {
 			{0x00C7, L"THOR"s},
 			{0x00C8, L"Constell8 NV"s},
 			{0x00C9, L"Pangaea Technology"s},
+			{0x00EE, L"Embedded Power Tech B.V."s},
 			{0x0101, L"St. Anne Engineering GmbH"s},
 			{0x0102, L"Bortis Elektronik"s},
 			{0x0103, L"Fontana Technologies"s},
@@ -443,6 +444,7 @@ namespace ESTA {
 			{0x05AC, L"PRstage"s},
 			{0x05AF, L"GUANGZHOU SIGWON ELECTRONICS CO., LTD"s},
 			{0x05B5, L"Turkowski GmbH"s},
+			{0x05B6, L"Seismiq"s},
 			{0x05BC, L"CantoUSA"s},
 			{0x05C0, L"Vertigo"s},
 			{0x005C, L"SHADOW LLC"s},
@@ -601,6 +603,7 @@ namespace ESTA {
 			{0x0753, L"F&V Europe B.V."s},
 			{0x0754, L"Guangzhou Lightlion Lighting Control Technology Co., LTD"s},
 			{0x0758, L"IMPOLUX GmbH"s},
+			{0x075D, L"CHRISTIAN GNAHORÉ"s},
 			{0x075E, L"TEKNiTS Middle East FZ LLC"s},
 			{0x075F, L"LEDEngin Inc."s},
 			{0x0762, L"Switch 2 Smart Tech"s},
@@ -1164,12 +1167,14 @@ namespace ESTA {
 			{0x1221, L"SAGITTER-SDJ-Proel"s},
 			{0x1222, L"SM International"s},
 			{0x122A, L"Guangzhou Magic Technology Co., Ltd."s},
+			{0x1230, L"Konvergens AS"s},
 			{0x1234, L"ESTA"s},
 			{0x1238, L"Tirso Lighting"s},
 			{0x123C, L"Arman Nurzhanov"s},
 			{0x1240, L"Canary Yellow Applications"s},
 			{0x1254, L"Griffin Lighting Solutions Inc."s},
 			{0x125A, L"Dongguan Xuancaixin Optoelectronic Technology Co., Ltd."s},
+			{0x125E, L"Koizumi Lighting Singapore Pte. Ltd."s},
 			{0x1268, L"Frontside Technology Services"s},
 			{0x126C, L"Pravdin Vitalii Fedotovych FOP"s},
 			{0x1272, L"Meros Inc"s},
@@ -1219,6 +1224,7 @@ namespace ESTA {
 			{0x1701, L"ARTBOX"s},
 			{0x170E, L"Serva Transport Systems GmbH"s},
 			{0x170F, L"Kezun Stage Lighting Equipment Co., Ltd."s},
+			{0x1713, L"LYTE Lighting Kft."s},
 			{0x174E, L"Nordgas SNe-lightingsystem"s},
 			{0x1750, L"Yuesheng International Limited"s},
 			{0x17FA, L"AXN Systems"s},
@@ -1238,9 +1244,12 @@ namespace ESTA {
 			{0x1901, L"Zhongshan Hiline Electronics Co., Ltd."s},
 			{0x1902, L"STAGEVision tech"s},
 			{0x190E, L"Creetiv Technology Co., Ltd."s},
+			{0x1920, L"Steve Sound"s},
 			{0x1938, L"Solid State Luminaires"s},
 			{0x1941, L"Ikan International, LLC"s},
 			{0x1956, L"Caligri GmbH"s},
+			{0x195F, L"Yuyao Lishuai Film and Television Equipment Co., Ltd."s},
+			{0x1961, L"Nineteen Sixtyone Limited"s},
 			{0x1998, L"PLS Electronics Ltd."s},
 			{0x19A7, L"Djip Co Industries"s},
 			{0x19B3, L"Stage Audio Works"s},
@@ -1260,6 +1269,7 @@ namespace ESTA {
 			{0x1A46, L"StageMatter"s},
 			{0x1A55, L"Hangzhou Shixu Digital Technology Co., Ltd."s},
 			{0x1A58, L"Wuxi Seastar Lighting Co.,Ltd."s},
+			{0x1A82, L"Manabu Katoh"s},
 			{0x1AAF, L"Gigacolor  technology Co., Ltd."s},
 			{0x1AE2, L"Jonas Rüter"s},
 			{0x1AFA, L"TMB"s},
@@ -1553,6 +1563,7 @@ namespace ESTA {
 			{0x4B46, L"Kino Flo, Inc."s},
 			{0x4B4C, L"KLH Electronics PLC"s},
 			{0x4B4D, L"KMX Inc."s},
+			{0x4B52, L"Kevin Redon"s},
 			{0x4B55, L"kuwatec, Inc."s},
 			{0x4C20, L"LAM32 srl"s},
 			{0x4C41, L"LaserAnimation Sollinger GmbH"s},
