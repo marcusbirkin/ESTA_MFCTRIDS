@@ -1,5 +1,5 @@
 ﻿{
-  "lastUpdated": "2026-11-29T04:53:03Z",
+  "lastUpdated": "2026-12-06T05:06:41Z",
   "manufacturers": [
     {
       "manufacturerID": 0,
@@ -773,6 +773,12 @@
       "manufacturerID": 201,
       "organizationName": "",
       "company": "Pangaea Technology",
+      "registered": true
+    },
+    {
+      "manufacturerID": 238,
+      "organizationName": "",
+      "company": "Embedded Power Tech B.V.",
       "registered": true
     },
     {
@@ -2438,6 +2444,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 1462,
+      "organizationName": "",
+      "company": "Seismiq",
+      "registered": true
+    },
+    {
       "manufacturerID": 1468,
       "organizationName": "",
       "company": "CantoUSA",
@@ -3383,6 +3395,12 @@
       "manufacturerID": 1880,
       "organizationName": "",
       "company": "IMPOLUX GmbH",
+      "registered": true
+    },
+    {
+      "manufacturerID": 1885,
+      "organizationName": "",
+      "company": "CHRISTIAN GNAHOR\u00c9",
       "registered": true
     },
     {
@@ -6764,6 +6782,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 4656,
+      "organizationName": "",
+      "company": "Konvergens AS",
+      "registered": true
+    },
+    {
       "manufacturerID": 4660,
       "organizationName": "",
       "company": "ESTA",
@@ -6797,6 +6821,12 @@
       "manufacturerID": 4698,
       "organizationName": "",
       "company": "Dongguan Xuancaixin Optoelectronic Technology Co., Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 4702,
+      "organizationName": "",
+      "company": "Koizumi Lighting Singapore Pte. Ltd.",
       "registered": true
     },
     {
@@ -7094,6 +7124,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 5907,
+      "organizationName": "",
+      "company": "LYTE Lighting Kft.",
+      "registered": true
+    },
+    {
       "manufacturerID": 5966,
       "organizationName": "",
       "company": "Nordgas SNe-lightingsystem",
@@ -7208,6 +7244,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 6432,
+      "organizationName": "",
+      "company": "Steve Sound",
+      "registered": true
+    },
+    {
       "manufacturerID": 6456,
       "organizationName": "",
       "company": "Solid State Luminaires",
@@ -7223,6 +7265,18 @@
       "manufacturerID": 6486,
       "organizationName": "",
       "company": "Caligri GmbH",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6495,
+      "organizationName": "",
+      "company": "Yuyao Lishuai Film and Television Equipment Co., Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6497,
+      "organizationName": "",
+      "company": "Nineteen Sixtyone Limited",
       "registered": true
     },
     {
@@ -7337,6 +7391,12 @@
       "manufacturerID": 6744,
       "organizationName": "",
       "company": "Wuxi Seastar Lighting Co.,Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6786,
+      "organizationName": "",
+      "company": "Manabu Katoh",
       "registered": true
     },
     {
@@ -9095,6 +9155,12 @@
       "manufacturerID": 19277,
       "organizationName": "",
       "company": "KMX Inc.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 19282,
+      "organizationName": "",
+      "company": "Kevin Redon",
       "registered": true
     },
     {
