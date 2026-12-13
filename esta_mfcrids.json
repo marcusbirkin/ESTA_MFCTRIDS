@@ -1,5 +1,5 @@
 ﻿{
-  "lastUpdated": "2026-12-06T05:06:41Z",
+  "lastUpdated": "2026-12-13T11:01:04Z",
   "manufacturers": [
     {
       "manufacturerID": 0,
@@ -1826,6 +1826,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 872,
+      "organizationName": "",
+      "company": "REMANA",
+      "registered": true
+    },
+    {
       "manufacturerID": 882,
       "organizationName": "",
       "company": "INACKS",
@@ -2498,6 +2504,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 1500,
+      "organizationName": "",
+      "company": "LANDRASOFT",
+      "registered": true
+    },
+    {
       "manufacturerID": 1504,
       "organizationName": "",
       "company": "esp_dmx",
@@ -2855,6 +2867,12 @@
       "manufacturerID": 1679,
       "organizationName": "",
       "company": "LEDEC GROUP LIMITED",
+      "registered": true
+    },
+    {
+      "manufacturerID": 1680,
+      "organizationName": "Eventmaxx",
+      "company": "Matthias Gebauer",
       "registered": true
     },
     {
@@ -6764,6 +6782,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 4638,
+      "organizationName": "",
+      "company": "Lu\u00eds Alberto Ribeiro",
+      "registered": true
+    },
+    {
       "manufacturerID": 4641,
       "organizationName": "",
       "company": "SAGITTER-SDJ-Proel",
@@ -6848,6 +6872,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 4732,
+      "organizationName": "",
+      "company": "Guangzhou Yufeng Optoelectronic Equipment Co., Ltd.",
+      "registered": true
+    },
+    {
       "manufacturerID": 4734,
       "organizationName": "",
       "company": "Symphony Interactive Inc",
@@ -6860,9 +6890,21 @@
       "registered": true
     },
     {
+      "manufacturerID": 4760,
+      "organizationName": "",
+      "company": "Agora International",
+      "registered": true
+    },
+    {
       "manufacturerID": 4784,
       "organizationName": "",
       "company": "Novoshine Semiconductor Technology Co., Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 4786,
+      "organizationName": "",
+      "company": "Federico Strumia",
       "registered": true
     },
     {
@@ -7010,6 +7052,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 5415,
+      "organizationName": "",
+      "company": "SHOW DOUTOR - SERVI\u00c7OS T\u00c9CNICOS PARA ESPECT\u00c1CULOS E EVENTOS, LDA",
+      "registered": true
+    },
+    {
       "manufacturerID": 5418,
       "organizationName": "",
       "company": "SHOWTACLE Ltd.",
@@ -7106,6 +7154,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 5868,
+      "organizationName": "",
+      "company": "Lighting Luna Co., Ltd.",
+      "registered": true
+    },
+    {
       "manufacturerID": 5889,
       "organizationName": "",
       "company": "ARTBOX",
@@ -7139,6 +7193,12 @@
       "manufacturerID": 5968,
       "organizationName": "YUESHENG",
       "company": "Yuesheng International Limited",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6120,
+      "organizationName": "",
+      "company": "ASG Design Services",
       "registered": true
     },
     {
@@ -7214,6 +7274,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 6336,
+      "organizationName": "",
+      "company": "ModulAir Design B.V.",
+      "registered": true
+    },
+    {
       "manufacturerID": 6396,
       "organizationName": "",
       "company": "Cinema Balloons Kft.",
@@ -7259,6 +7325,12 @@
       "manufacturerID": 6465,
       "organizationName": "",
       "company": "Ikan International, LLC",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6483,
+      "organizationName": "",
+      "company": "AMAV Event Solutions Inc",
       "registered": true
     },
     {
@@ -7397,6 +7469,18 @@
       "manufacturerID": 6786,
       "organizationName": "",
       "company": "Manabu Katoh",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6789,
+      "organizationName": "",
+      "company": "Visiolite LLC",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6807,
+      "organizationName": "",
+      "company": "Calle Lindkvist",
       "registered": true
     },
     {
@@ -7805,6 +7889,12 @@
       "manufacturerID": 9138,
       "organizationName": "",
       "company": "Gekko Technology Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 9232,
+      "organizationName": "",
+      "company": "ApplyLight Oy",
       "registered": true
     },
     {
@@ -10121,6 +10211,18 @@
       "manufacturerID": 22664,
       "organizationName": "",
       "company": "Plsao Optoelectronics Technology Co., Ltd.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 22859,
+      "organizationName": "",
+      "company": "GUANGZHOU YUEPENG ELECTRONIC TECHNOLOGY CO., LTD.",
+      "registered": true
+    },
+    {
+      "manufacturerID": 22859,
+      "organizationName": "",
+      "company": "GUANGZHOU YUEPENG ELECTRONIC TECHNOLOGY CO., LTD.",
       "registered": true
     },
     {
