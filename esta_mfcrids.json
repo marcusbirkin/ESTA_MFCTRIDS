@@ -1,5 +1,5 @@
 ﻿{
-  "lastUpdated": "2026-12-13T11:01:04Z",
+  "lastUpdated": "2026-12-20T03:01:35Z",
   "manufacturers": [
     {
       "manufacturerID": 0,
@@ -2903,6 +2903,12 @@
       "manufacturerID": 1688,
       "organizationName": "",
       "company": "Techni-Lux",
+      "registered": true
+    },
+    {
+      "manufacturerID": 1691,
+      "organizationName": "",
+      "company": "SUB  PRO. Light. Co., Ltd.",
       "registered": true
     },
     {
@@ -6980,6 +6986,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 5196,
+      "organizationName": "",
+      "company": "BE IN Control, LLC",
+      "registered": true
+    },
+    {
       "manufacturerID": 5214,
       "organizationName": "",
       "company": "ASTEL d.o.o.",
@@ -7232,6 +7244,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 6192,
+      "organizationName": "",
+      "company": "Icon Lighting Inc.",
+      "registered": true
+    },
+    {
       "manufacturerID": 6257,
       "organizationName": "",
       "company": "Smoke Factory GmbH",
@@ -7322,6 +7340,12 @@
       "registered": true
     },
     {
+      "manufacturerID": 6462,
+      "organizationName": "",
+      "company": "Jean-Marie Farges",
+      "registered": true
+    },
+    {
       "manufacturerID": 6465,
       "organizationName": "",
       "company": "Ikan International, LLC",
@@ -7391,6 +7415,12 @@
       "manufacturerID": 6588,
       "organizationName": "",
       "company": "Newtone AS",
+      "registered": true
+    },
+    {
+      "manufacturerID": 6609,
+      "organizationName": "",
+      "company": "DekoBokoTech LLC",
       "registered": true
     },
     {
