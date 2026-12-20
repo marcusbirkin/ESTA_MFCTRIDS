@@ -2,7 +2,7 @@
  * @file esta_mfcrids.hpp
  * @brief ESTA ManufacturerIDs
  * @details Auto generated from https://tsp.esta.org/tsp/working_groups/CP/mfctrIDs.php
- * @date 2026-12-13T11:00:30Z
+ * @date 2026-12-20T03:00:56Z
  */
 
 #ifndef ESTA_MFCTRIDS_HPP
@@ -521,6 +521,7 @@ namespace ESTA {
 			{0x0696, L"SHENZHEN HOION LIGHTING CO.,LTD"s},
 			{0x0697, L"Shenzhen LED Innovator Technology Co., Ltd"s},
 			{0x0698, L"Techni-Lux"s},
+			{0x069B, L"SUB  PRO. Light. Co., Ltd."s},
 			{0x06A0, L"Light.Audio.Design"s},
 			{0x06A1, L"ProTec GmbH"s},
 			{0x06A3, L"RODLIGHT ALBRECHT SILBERBERGER"s},
@@ -1200,6 +1201,7 @@ namespace ESTA {
 			{0x134D, L"VT-Control"s},
 			{0x1370, L"Ingenieurbuero Stahlkopf"s},
 			{0x13AE, L"Smartpark Creative Solutions"s},
+			{0x144C, L"BE IN Control, LLC"s},
 			{0x145E, L"ASTEL d.o.o."s},
 			{0x1460, L"SEIKO Epson Corporation"s},
 			{0x1464, L"HUMAL Elektroonika OU"s},
@@ -1242,6 +1244,7 @@ namespace ESTA {
 			{0x1809, L"Rotolight"s},
 			{0x180A, L"Guangdong Longjoin Optoelectronics Technology Co. Ltd."s},
 			{0x180B, L"Light stream"s},
+			{0x1830, L"Icon Lighting Inc."s},
 			{0x1871, L"Smoke Factory GmbH"s},
 			{0x1872, L"Super-Can Industry Growing Co. Ltd."s},
 			{0x1873, L"Zhongshan Wellmake Electronic Technology Co., Ltd."s},
@@ -1257,6 +1260,7 @@ namespace ESTA {
 			{0x190E, L"Creetiv Technology Co., Ltd."s},
 			{0x1920, L"Steve Sound"s},
 			{0x1938, L"Solid State Luminaires"s},
+			{0x193E, L"Jean-Marie Farges"s},
 			{0x1941, L"Ikan International, LLC"s},
 			{0x1953, L"AMAV Event Solutions Inc"s},
 			{0x1956, L"Caligri GmbH"s},
@@ -1269,6 +1273,7 @@ namespace ESTA {
 			{0x19BA, L"Guangzhou Xinzhijie Photoelectric Co., Ltd."s},
 			{0x19BB, L"Panalux Ltd."s},
 			{0x19BC, L"Newtone AS"s},
+			{0x19D1, L"DekoBokoTech LLC"s},
 			{0x19D7, L"TPK Optoelectronic Tech Co., Ltd."s},
 			{0x19E0, L"Illusion Universe Co. Ltd."s},
 			{0x19F8, L"CEZOS Spolka z ograniczona odpowiedzialnoscia, sp.k."s},
